@@ -1,0 +1,11 @@
+torch==2.6.0
+torchvision==0.21.0
+pytorch-lightning==2.5.1
+torchmetrics==1.7.1
+tensorboard==2.19.0
+numpy==1.26.4
+matplotlib==3.10.1
+ipykernel==6.29.5
+nbformat==5.10.4
+nbclient==0.10.2
+setuptools==75.8.2
